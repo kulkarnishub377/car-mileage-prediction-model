@@ -589,3 +589,4 @@ Commit #588 |  | Wed Mar 25 05:50:52 UTC 2026
 Commit #589 |  | Wed Mar 25 05:50:52 UTC 2026
 Commit #590 |  | Wed Mar 25 05:50:52 UTC 2026
 Commit #591 |  | Wed Mar 25 05:50:52 UTC 2026
+Commit #592 | Docs: updated change notes | Wed Mar 25 05:50:52 UTC 2026
